@@ -201,5 +201,5 @@ spctl -a -vv /Applications/Троеточие.app
 ---
 
 <div align="center">
-<sub>Здесь лежат выпуски для Mac и Windows и принимается обратная связь. Исходный код приложения закрыт.<br>Троеточие делают Рустем, Аскар и Андрей · <a href="https://troetochie.com">troetochie.com</a></sub>
+<sub>Здесь лежат выпуски для Mac и Windows и принимается обратная связь. Исходный код приложения закрыт.<br>Троеточие делают Рустем и Аскар · <a href="https://troetochie.com">troetochie.com</a></sub>
 </div>
